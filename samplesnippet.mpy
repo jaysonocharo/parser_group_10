@@ -1,6 +1,6 @@
 limit = 5
 sum = 0
-while limit < 10:
+while limit > 10:
     sum = sum + limit
     limit = limit + 1
 if sum <= 20:
